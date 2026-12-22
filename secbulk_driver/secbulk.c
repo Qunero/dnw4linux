@@ -9,7 +9,7 @@
 #define SECBULK_MAJOR	102
 #define SECBULK_MINOR	0
 #define DRIVER_NAME	"secbulk"
-#define BULKOUT_BUFFER_SIZE	512
+#define BULKOUT_BUFFER_SIZE	(1024*1024)
 
 #ifdef OK6410 
 	#define		DOWNLOAD_USB_ID_MAJOR		0x04e8

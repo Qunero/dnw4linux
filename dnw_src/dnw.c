@@ -108,8 +108,8 @@ int main(int argc, char* argv[])
 	 * the following 4 bytes store the file size ;
 	 * and the last 2 bytes store the sum of each bytes of the file ;
 	 */
-	*((unsigned long*)file_buffer) = DOWNLOAD_ADDR; 	//load address
-	*((unsigned long*)file_buffer+1) = file_stat.st_size+10;	//file size
+	*((u_int32_t*)file_buffer) = DOWNLOAD_ADDR; 	//load address
+	*((u_int32_t*)file_buffer+1) = file_stat.st_size+10;	//file size
 	unsigned short sum = 0;
 	int i;
 	for(i=8; i<file_stat.st_size+8; i++)	{
